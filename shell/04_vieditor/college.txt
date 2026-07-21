@@ -1,0 +1,4 @@
+college name : balaji college 
+location : jaipur
+income : 1500000000
+

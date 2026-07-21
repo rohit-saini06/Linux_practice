@@ -1,0 +1,5 @@
+shell : shell is a programming 
+kernel: the heart of linux
+ubuntu: ubuntu is a OS
+virtual box: it is a virtual box
+setup: setup is a numerical concept

@@ -1,0 +1,4 @@
+hello student
+course : MCA
+year:2026
+total students: 56
